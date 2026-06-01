@@ -28,7 +28,7 @@ while True:
         continue
 
     cv2.imshow("Bursa Belediyesi Canlı Yayın", frame)
-    if cv2.waitKey(33) & 0xFF == ord('q'):
+    if cv2.waitKey(40) & 0xFF == ord('q'):
         break
 
 cap.release()
