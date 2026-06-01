@@ -2,7 +2,7 @@ import cv2
 import os
 import sys
 
-DEFAULT_URL = "https://canliyayin.bursa.bel.tr/cdnlive/egitim_700.stream/chunklist_w374827455.m3u8"
+DEFAULT_URL = "https://canliyayin.bursa.bel.tr/cdnlive/egitim_700.stream/chunklist_w581143460.m3u8"
 
 STREAM_URL = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_URL
 
@@ -28,7 +28,7 @@ while True:
         continue
 
     cv2.imshow("Bursa Belediyesi Canlı Yayın", frame)
-    if cv2.waitKey(1) & 0xFF == ord('q'):
+    if cv2.waitKey(33) & 0xFF == ord('q'):
         break
 
 cap.release()
